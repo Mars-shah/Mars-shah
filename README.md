@@ -3,7 +3,7 @@
 **Software & Biomedical Engineering (iBioMed)** student at **McMaster University**  
 Building full-stack web apps, games, embedded systems, and practical health-tech tools.
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&color=FF0000&lines=Let%27s+connect+%E2%9E%A4)<br>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=24&color=007396&lines=Let%27s+connect+%E2%9E%A4)<br>
 [marutshah.ca](https://marutshah.ca) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/marut-shah
 ) &nbsp;|&nbsp; [Email](mailto:shahmarut01@gmail.com)
 
