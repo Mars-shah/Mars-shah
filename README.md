@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Marut Shah
 
-<!--
-**Mars-shah/Mars-shah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software & Biomedical Engineering (iBioMed)** student at **McMaster University**  
+Building full-stack web apps, games, embedded systems, and practical health-tech tools.
 
-Here are some ideas to get you started:
+🌐 [marutshah.ca](https://marutshah.ca) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/marut-shah
+) &nbsp;|&nbsp; 📧 [Email Me](mailto:shahmarut01@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+###  Featured Projects
+* **Pine & Post** *(Private / Coming Soon)* — A browser-based hotel management game built with  JavaScript, HTML, and CSS.*
+* **[BioTrack](https://bio-track-amber.vercel.app)** — Full-stack web application deployed on Vercel via GitHub CI/CD. 
+* **[marutshah.ca](https://marutshah.ca)** — Personal portfolio website showcasing my engineering projects, coursework, and technical experience.
+
+---
+
+### Tech Stack
+
+* **Software & Design:** Object-Oriented Design (SOLID, GRASP, Design Patterns), Data Structures & Algorithms, UML, Formal Verification (LTSA), SQL
+* **Web & Deployment:** Full-Stack Web Development, Git, GitHub, Vercel
+* **Certifications:** IBM Project Management Fundamentals, IBM Intro to Software Engineering Certificate, WHMIS
+
+---
+
+### GitHub Stats
+
+![Marut's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mars-shah&show_icons=true&theme=tokyonight&hide_border=true)
