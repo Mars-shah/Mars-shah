@@ -9,7 +9,7 @@ Building full-stack web apps, games, embedded systems, and practical health-tech
 
 ---
 ###  Featured Projects
-* **Pine & Post** *(Private / Coming Soon)* — A browser-based hotel management game built with  JavaScript, HTML, and CSS.*
+* **Pine & Post** *(Private / Coming Soon)* — A browser-based hotel management game built with  JavaScript, HTML, and CSS.
 * **[BioTrack](https://bio-track-amber.vercel.app)** — Full-stack web application deployed on Vercel via GitHub CI/CD. 
 * **[marutshah.ca](https://marutshah.ca)** — Personal portfolio website showcasing my engineering projects, coursework, and technical experience.
   
