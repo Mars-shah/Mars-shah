@@ -1,4 +1,4 @@
-# Hi, I'm Marut Shah
+# Hi, I'm Marut 
 
 **Software & Biomedical Engineering (iBioMed)** student at **McMaster University**  
 Building full-stack web apps, games, embedded systems, and practical health-tech tools.
