@@ -1,6 +1,6 @@
-[![Marut Shah — Software & Biomedical Engineering](https://raw.githubusercontent.com/Mars-shah/Mars-shah/main/assets/banner.png?v=2)](https://marutshah.ca)
+[![Marut Shah — Software & Biomedical Engineering](https://cdn.jsdelivr.net/gh/Mars-shah/Mars-shah@main/assets/banner.png)](https://marutshah.ca)
 
-I'm an **iBioMed student at McMaster University** specializing in software engineering. I build health apps, write embedded software, and make cozy games in my spare time.
+I'm **Marut Shah**, an **iBioMed student at McMaster University** specializing in software engineering. I build health apps, write embedded software, and make cozy games in my spare time.
 
 **Currently building** · I'm adapting BioTrack for mobile and working with McMaster Aviation Space Systems on software that collects sensor readings during a high-altitude balloon flight.
 
@@ -15,22 +15,22 @@ I'm an **iBioMed student at McMaster University** specializing in software engin
 <details>
 <summary>Show preview · Guests checking in</summary>
 
-[![Guests arriving at the front desk of a mountain hotel](https://raw.githubusercontent.com/Mars-shah/Mars-shah/main/assets/pine-and-post.gif?v=2)](https://pine-and-post.vercel.app/)
+[![Guests arriving at the front desk of a mountain hotel](https://cdn.jsdelivr.net/gh/Mars-shah/Mars-shah@main/assets/pine-and-post.gif)](https://pine-and-post.vercel.app/)
 
 </details>
 
-**[BioTrack](https://bio-track-amber.vercel.app)** · Log health metrics and compare weekly, monthly, and all-time trends. I built the dashboard with React and the API with FastAPI and PostgreSQL. [Source](https://github.com/Mars-shah/BioTrack)
+**[BioTrack](https://bio-track-amber.vercel.app)** · Log health metrics and compare weekly, monthly, and all-time trends. I built the dashboard with React and the API with FastAPI and PostgreSQL · [View code on GitHub](https://github.com/Mars-shah/BioTrack)
 
 <details>
 <summary>Show preview · Weekly and monthly trends with sample data</summary>
 
-[![BioTrack switches between seven and thirty days of sample measurements](https://raw.githubusercontent.com/Mars-shah/Mars-shah/main/assets/biotrack.gif?v=2)](https://bio-track-amber.vercel.app)
+[![BioTrack switches between seven and thirty days of sample measurements](https://cdn.jsdelivr.net/gh/Mars-shah/Mars-shah@main/assets/biotrack.gif)](https://bio-track-amber.vercel.app)
 
 </details>
 
-**[Study With Focus](https://mars-shah.github.io/StudyWithFocus/)** · Plan a study session with a Pomodoro timer, a checklist, and a choice of themes. [Source](https://github.com/Mars-shah/StudyWithFocus)
+**[Study With Focus](https://mars-shah.github.io/StudyWithFocus/)** · Plan a study session with a Pomodoro timer, a checklist, and a choice of themes · [View code on GitHub](https://github.com/Mars-shah/StudyWithFocus)
 
-**[Portfolio](https://marutshah.ca)** · Explore my engineering work through four seasonal landscapes built with Next.js and TypeScript. There's a game hidden in the cabin. [Source](https://github.com/Mars-shah/Portfolio)
+**[Portfolio](https://marutshah.ca)** · Explore my engineering work through four seasonal landscapes built with Next.js and TypeScript. There's a game hidden in the cabin · [View code on GitHub](https://github.com/Mars-shah/Portfolio)
 
 ---
 
@@ -61,6 +61,6 @@ I'm an **iBioMed student at McMaster University** specializing in software engin
 <details>
 <summary>Show contribution snake</summary>
 
-![A snake travelling through my GitHub contributions over the past year](https://raw.githubusercontent.com/Mars-shah/Mars-shah/main/assets/snake.svg?v=2)
+![A snake travelling through my GitHub contributions over the past year](https://cdn.jsdelivr.net/gh/Mars-shah/Mars-shah@main/assets/snake.svg)
 
 </details>
