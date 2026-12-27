@@ -1,28 +1,44 @@
-# Hi, I'm Marut 
+# Hi, I'm Marut Shah
 
-**Software & Biomedical Engineering (iBioMed)** student at **McMaster University**  
-Building full-stack web apps, games, embedded systems, and practical health-tech tools.
+I study **Software & Biomedical Engineering (iBioMed)** at **McMaster University**. I build health apps, write embedded software, and make cozy games in my spare time.
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=1000&size=24&color=000000&lines=Let%27s+connect+%E2%9E%A4)<br>
-[marutshah.ca](https://marutshah.ca) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/marut-shah
-) &nbsp;|&nbsp; [Email](mailto:shahmarut01@gmail.com)
+**Currently building** · I'm adapting BioTrack for mobile and working with McMaster Aviation Space Systems on software that collects sensor readings during a high-altitude balloon flight.
+
+![Let's connect](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&color=347ACC&width=240&height=36&lines=Let%27s+connect+%E2%9E%A4)
+
+[marutshah.ca](https://marutshah.ca) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/marut-shah) &nbsp; | &nbsp; [Email](mailto:shahmarut01@gmail.com)
 
 ---
-###  Featured Projects
-* **[Pine & Post](https://pine-and-post.vercel.app)** — A browser-based hotel management game built with  JavaScript, HTML, and CSS.
-* **[BioTrack](https://bio-track-amber.vercel.app)** — Full-stack web application deployed on Vercel via GitHub CI/CD.
-* **[marutshah.ca](https://marutshah.ca)** — Personal portfolio website showcasing my engineering projects, coursework, and technical experience.
-* **[StudyWithFocus](https://mars-shah.github.io/StudyWithFocus/)** - A studying website I made, featuring a pomodoro timer, checklist, and multiple themes. 
-  
+
+### Featured Projects
+
+- **[Pine & Post](https://pine-and-post.vercel.app/)** — Run a pixel-art hotel, hire staff, and keep guests happy while balancing the books. I built the simulation in JavaScript with HTML5 Canvas.
+- **[BioTrack](https://bio-track-amber.vercel.app)** — Log health metrics and compare weekly, monthly, and all-time trends. I built the dashboard with React and the API with FastAPI and PostgreSQL. [Source](https://github.com/Mars-shah/BioTrack)
+- **[Study With Focus](https://mars-shah.github.io/StudyWithFocus/)** — Plan a study session with a Pomodoro timer, a checklist, and a choice of themes. [Source](https://github.com/Mars-shah/StudyWithFocus)
+- **[Portfolio](https://marutshah.ca)** — Explore my engineering work through four seasonal landscapes built with Next.js and TypeScript. There's a game hidden in the cabin. [Source](https://github.com/Mars-shah/Portfolio)
+
 ---
+
 ### Tech Stack
-* **Software & Design:** Object-Oriented Design (SOLID, GRASP, Design Patterns), Data Structures & Algorithms, UML, Formal Verification (LTSA), SQL
-* **Web & Deployment:** Full-Stack Web Development, Git, GitHub, Vercel
-* **Certifications:** IBM Project Management Fundamentals, IBM Intro to Software Engineering Certificate, WHMIS
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge)
+![C++](https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-B94713?style=for-the-badge)
+
+- **Frontend** · React, Next.js, Tailwind CSS, HTML5, CSS, Canvas, Vite, Recharts
+- **Backend & data** · FastAPI, SQLAlchemy, PostgreSQL, REST APIs, JWT authentication
+- **Testing & deployment** · JUnit, Git, GitHub, Linux, Vercel, Render, Neon
+- **Engineering & modeling** · SimBiology, UML, FSP, formal verification with LTSA
+
+<details>
+<summary>Software design & certifications</summary>
+
+- **Software design** · Object-oriented design, SOLID, GRASP, design patterns, data structures and algorithms
+- **Certifications** · IBM Project Management Fundamentals, IBM Intro to Software Engineering Certificate, WHMIS
+
+</details>
