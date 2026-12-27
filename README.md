@@ -1,10 +1,8 @@
-# Hi, I'm Marut Shah
+[![Marut Shah — Software & Biomedical Engineering](assets/banner.png)](https://marutshah.ca)
 
-I study **Software & Biomedical Engineering (iBioMed)** at **McMaster University**. I build health apps, write embedded software, and make cozy games in my spare time.
+I'm an **iBioMed student at McMaster University** specializing in software engineering. I build health apps, write embedded software, and make cozy games in my spare time.
 
 **Currently building** · I'm adapting BioTrack for mobile and working with McMaster Aviation Space Systems on software that collects sensor readings during a high-altitude balloon flight.
-
-![Let's connect](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&color=347ACC&width=240&height=36&lines=Let%27s+connect+%E2%9E%A4)
 
 [marutshah.ca](https://marutshah.ca) &nbsp; | &nbsp; [LinkedIn](https://www.linkedin.com/in/marut-shah) &nbsp; | &nbsp; [Email](mailto:shahmarut01@gmail.com)
 
@@ -12,10 +10,27 @@ I study **Software & Biomedical Engineering (iBioMed)** at **McMaster University
 
 ### Featured Projects
 
-- **[Pine & Post](https://pine-and-post.vercel.app/)** — Run a pixel-art hotel, hire staff, and keep guests happy while balancing the books. I built the simulation in JavaScript with HTML5 Canvas.
-- **[BioTrack](https://bio-track-amber.vercel.app)** — Log health metrics and compare weekly, monthly, and all-time trends. I built the dashboard with React and the API with FastAPI and PostgreSQL. [Source](https://github.com/Mars-shah/BioTrack)
-- **[Study With Focus](https://mars-shah.github.io/StudyWithFocus/)** — Plan a study session with a Pomodoro timer, a checklist, and a choice of themes. [Source](https://github.com/Mars-shah/StudyWithFocus)
-- **[Portfolio](https://marutshah.ca)** — Explore my engineering work through four seasonal landscapes built with Next.js and TypeScript. There's a game hidden in the cabin. [Source](https://github.com/Mars-shah/Portfolio)
+**[Pine & Post](https://pine-and-post.vercel.app/)** · Run a pixel-art hotel, hire staff, and keep guests happy while balancing the books. I built the simulation in JavaScript with HTML5 Canvas.
+
+<details>
+<summary>Watch guests check in</summary>
+
+[![Guests arriving at the front desk of a mountain hotel](assets/pine-and-post.gif)](https://pine-and-post.vercel.app/)
+
+</details>
+
+**[BioTrack](https://bio-track-amber.vercel.app)** · Log health metrics and compare weekly, monthly, and all-time trends. I built the dashboard with React and the API with FastAPI and PostgreSQL. [Source](https://github.com/Mars-shah/BioTrack)
+
+<details>
+<summary>Compare weekly and monthly trends with sample data</summary>
+
+[![BioTrack switches between seven and thirty days of sample measurements](assets/biotrack.gif)](https://bio-track-amber.vercel.app)
+
+</details>
+
+**[Study With Focus](https://mars-shah.github.io/StudyWithFocus/)** · Plan a study session with a Pomodoro timer, a checklist, and a choice of themes. [Source](https://github.com/Mars-shah/StudyWithFocus)
+
+**[Portfolio](https://marutshah.ca)** · Explore my engineering work through four seasonal landscapes built with Next.js and TypeScript. There's a game hidden in the cabin. [Source](https://github.com/Mars-shah/Portfolio)
 
 ---
 
@@ -40,5 +55,12 @@ I study **Software & Biomedical Engineering (iBioMed)** at **McMaster University
 
 - **Software design** · Object-oriented design, SOLID, GRASP, design patterns, data structures and algorithms
 - **Certifications** · IBM Project Management Fundamentals, IBM Intro to Software Engineering Certificate, WHMIS
+
+</details>
+
+<details>
+<summary>Contribution snake</summary>
+
+![A snake travelling through my GitHub contributions over the past year](assets/snake.svg)
 
 </details>
