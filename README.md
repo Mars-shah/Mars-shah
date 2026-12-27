@@ -1,6 +1,6 @@
 [![Marut Shah — Software & Biomedical Engineering](https://cdn.jsdelivr.net/gh/Mars-shah/Mars-shah@main/assets/banner.png)](https://marutshah.ca)
 
-I'm **Marut Shah**, an **iBioMed student at McMaster University** specializing in software engineering. I build health apps, write embedded software, and make cozy games in my spare time.
+Hi I'm **Marut Shah**, an **iBioMed student at McMaster University** specializing in software engineering. I build health apps, write embedded software, and make cozy games in my spare time.
 
 **Currently building** · I'm adapting BioTrack for mobile and working with McMaster Aviation Space Systems on software that collects sensor readings during a high-altitude balloon flight.
 
@@ -20,13 +20,6 @@ I'm **Marut Shah**, an **iBioMed student at McMaster University** specializing i
 </details>
 
 **[BioTrack](https://bio-track-amber.vercel.app)** · Log health metrics and compare weekly, monthly, and all-time trends. I built the dashboard with React and the API with FastAPI and PostgreSQL · [View code on GitHub](https://github.com/Mars-shah/BioTrack)
-
-<details>
-<summary>Show preview · Weekly and monthly trends with sample data</summary>
-
-[![BioTrack switches between seven and thirty days of sample measurements](https://cdn.jsdelivr.net/gh/Mars-shah/Mars-shah@main/assets/biotrack.gif)](https://bio-track-amber.vercel.app)
-
-</details>
 
 **[Study With Focus](https://mars-shah.github.io/StudyWithFocus/)** · Plan a study session with a Pomodoro timer, a checklist, and a choice of themes · [View code on GitHub](https://github.com/Mars-shah/StudyWithFocus)
 
