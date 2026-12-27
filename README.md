@@ -30,7 +30,7 @@ I'm **Marut Shah**, an **iBioMed student at McMaster University** specializing i
 
 **[Study With Focus](https://mars-shah.github.io/StudyWithFocus/)** · Plan a study session with a Pomodoro timer, a checklist, and a choice of themes · [View code on GitHub](https://github.com/Mars-shah/StudyWithFocus)
 
-**[Portfolio](https://marutshah.ca)** · Explore my engineering work through four seasonal landscapes built with Next.js and TypeScript. There's a game hidden in the cabin · [View code on GitHub](https://github.com/Mars-shah/Portfolio)
+**[Portfolio](https://marutshah.ca)** · Explore my engineering work through four seasonal landscapes built with Next.js and TypeScript. There's a game hidden in the cabin
 
 ---
 
