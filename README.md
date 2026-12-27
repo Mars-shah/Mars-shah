@@ -1,4 +1,4 @@
-[![Marut Shah — Software & Biomedical Engineering](assets/banner.png)](https://marutshah.ca)
+[![Marut Shah — Software & Biomedical Engineering](https://raw.githubusercontent.com/Mars-shah/Mars-shah/main/assets/banner.png?v=2)](https://marutshah.ca)
 
 I'm an **iBioMed student at McMaster University** specializing in software engineering. I build health apps, write embedded software, and make cozy games in my spare time.
 
@@ -13,18 +13,18 @@ I'm an **iBioMed student at McMaster University** specializing in software engin
 **[Pine & Post](https://pine-and-post.vercel.app/)** · Run a pixel-art hotel, hire staff, and keep guests happy while balancing the books. I built the simulation in JavaScript with HTML5 Canvas.
 
 <details>
-<summary>Watch guests check in</summary>
+<summary>Show preview · Guests checking in</summary>
 
-[![Guests arriving at the front desk of a mountain hotel](assets/pine-and-post.gif)](https://pine-and-post.vercel.app/)
+[![Guests arriving at the front desk of a mountain hotel](https://raw.githubusercontent.com/Mars-shah/Mars-shah/main/assets/pine-and-post.gif?v=2)](https://pine-and-post.vercel.app/)
 
 </details>
 
 **[BioTrack](https://bio-track-amber.vercel.app)** · Log health metrics and compare weekly, monthly, and all-time trends. I built the dashboard with React and the API with FastAPI and PostgreSQL. [Source](https://github.com/Mars-shah/BioTrack)
 
 <details>
-<summary>Compare weekly and monthly trends with sample data</summary>
+<summary>Show preview · Weekly and monthly trends with sample data</summary>
 
-[![BioTrack switches between seven and thirty days of sample measurements](assets/biotrack.gif)](https://bio-track-amber.vercel.app)
+[![BioTrack switches between seven and thirty days of sample measurements](https://raw.githubusercontent.com/Mars-shah/Mars-shah/main/assets/biotrack.gif?v=2)](https://bio-track-amber.vercel.app)
 
 </details>
 
@@ -36,14 +36,14 @@ I'm an **iBioMed student at McMaster University** specializing in software engin
 
 ### Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge)
-![C++](https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
-![MATLAB](https://img.shields.io/badge/MATLAB-B94713?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&cacheSeconds=86400)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white&cacheSeconds=86400)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&cacheSeconds=86400)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&cacheSeconds=86400)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&cacheSeconds=86400)
+![C++](https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge&cacheSeconds=86400)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&cacheSeconds=86400)
+![MATLAB](https://img.shields.io/badge/MATLAB-B94713?style=for-the-badge&cacheSeconds=86400)
 
 - **Frontend** · React, Next.js, Tailwind CSS, HTML5, CSS, Canvas, Vite, Recharts
 - **Backend & data** · FastAPI, SQLAlchemy, PostgreSQL, REST APIs, JWT authentication
@@ -59,8 +59,8 @@ I'm an **iBioMed student at McMaster University** specializing in software engin
 </details>
 
 <details>
-<summary>Contribution snake</summary>
+<summary>Show contribution snake</summary>
 
-![A snake travelling through my GitHub contributions over the past year](assets/snake.svg)
+![A snake travelling through my GitHub contributions over the past year](https://raw.githubusercontent.com/Mars-shah/Mars-shah/main/assets/snake.svg?v=2)
 
 </details>
